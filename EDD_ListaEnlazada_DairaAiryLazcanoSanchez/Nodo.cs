@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Text;
 
 namespace EDD_ListaEnlazada_DairaAiryLazcanoSanchez
@@ -8,7 +7,7 @@ namespace EDD_ListaEnlazada_DairaAiryLazcanoSanchez
     {
         //campos
         private int dato;
-        private Nodo siguiente;
+        private Nodo? siguiente;   //? puede ser nulo
 
         //metodos
         public Nodo(int dato)
@@ -23,11 +22,13 @@ namespace EDD_ListaEnlazada_DairaAiryLazcanoSanchez
             get { return dato; }
             set { dato = value; }
         }
-        public Nodo Siguiente
+        public Nodo? Siguiente
         {
             get { return siguiente; }
             set { siguiente = value; }
         }
+
+
 
 
     
